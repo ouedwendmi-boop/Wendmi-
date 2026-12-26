@@ -1,0 +1,6 @@
+{
+  "name": "Wendmi Money",
+  "description": "Suivi local et hors connexion de vos comptes Orange Money, Moov Money et Telecel Money en FCFA, avec budgets, graphiques, export PDF/CSV et verrouillage PIN/biométrique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

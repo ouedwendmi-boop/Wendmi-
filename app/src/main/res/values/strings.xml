@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Wendmi Money</string>
+    <string name="brand_title">WENDMI MONEY TRACK</string>
+    <string name="brand_tagline">Maîtrisez chaque franc CFA.</string>
+    <string name="offline_badge">100% hors connexion • Local</string>
+    <string name="unlock_subtitle">Déverrouillage local requis</string>
+    <string name="unlock_setup_title">Créer votre code PIN</string>
+    <string name="unlock_setup_subtitle">Protégez vos comptes mobile money en local (4 chiffres min.)</string>
+    <string name="unlock_confirm_title">Confirmer votre code PIN</string>
+    <string name="unlock_button">Déverrouiller</string>
+    <string name="unlock_biometric">Biométrie</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_accounts">Comptes</string>
+    <string name="nav_add">Ajouter</string>
+    <string name="nav_stats">Statistiques</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="total_balance_label">Solde total disponible</string>
+    <string name="income_label">Entrées</string>
+    <string name="expense_label">Dépenses</string>
+    <string name="fees_label">Frais opérateurs</string>
+    <string name="balance_distribution">Répartition des soldes</string>
+    <string name="recent_transactions">Dernières transactions</string>
+    <string name="see_all">Voir tout</string>
+</resources>
